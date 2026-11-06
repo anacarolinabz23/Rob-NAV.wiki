@@ -1,0 +1,2 @@
+https://www.tinkercad.com/things/bWPVuczKYF9-tremendous-kup
+**Atenção!** Este robô pode ser alimentado com tensão entre 7,2V a 9V. Neste projeto podermos usar 6 pilhas AA ou 2 baterias ion de litium 3,0V.
