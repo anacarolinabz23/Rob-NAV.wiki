@@ -17,4 +17,4 @@ As documentações serão adicionadas e atualizadas conforme o andamento do proj
 
 **Situação do projeto**
 
-O projeto está em fase de desenvolvimento. A documentação encontra-se em construção e será complementada durante as próximas etapas.****
+O projeto está em fase de desenvolvimento. A documentação encontra-se em construção e será complementada durante as próximas etapas.
