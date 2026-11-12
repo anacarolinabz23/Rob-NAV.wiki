@@ -1,3 +1,5 @@
+**Robô NAV**
+
 Bem-vindo(a) à documentação do projeto Robô NAV!
 
 Este projeto acadêmico tem como objetivo desenvolver um robô móvel autônomo utilizando Arduino, capaz de detectar obstáculos e realizar desvios.
