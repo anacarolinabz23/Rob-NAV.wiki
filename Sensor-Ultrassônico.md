@@ -1,31 +1,28 @@
-# Montagem do sensor ultrassônico HC - SR04
+## Instalação do sensor no Robô NAV
 
-O HC-SR04 é um sensor eletrônico utilizado para medir a distância entre ele e um objeto, sem precisar encostar nele. Ele funciona por meio de ondas sonoras de alta frequência, chamadas de ultrassom, que não conseguimos ouvir.
+O sensor ultrassônico HC-SR04 foi instalado na parte frontal do chassi do Robô NAV, permitindo identificar obstáculos durante a movimentação do robô.
+
+Sua fixação foi realizada de maneira que os dois transdutores do sensor ficassem voltados para a direção de deslocamento, possibilitando a emissão e a recepção das ondas ultrassônicas.
+
+O sensor foi integrado ao Arduino Uno por meio de fios jumpers, utilizando as conexões digitais responsáveis pelo envio e recebimento dos sinais.
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/10bffa1e-2ff8-4865-b74f-6592ab19ac46" />
 
-**Como funciona?**
+## Integração com a programação do Arduino
 
-O funcionamento acontece em quatro etapas:
+O sensor HC-SR04 foi integrado ao código desenvolvido para o Robô NAV, utilizando os seguintes pinos:
 
-1. Envio do sinal: o sensor emite uma onda ultrassônica.
-2. Reflexão: essa onda encontra um objeto e retorna.
-3. Recebimento: o sensor recebe a onda que voltou.
-4. Cálculo: o sensor mede o tempo de ida e volta da onda para descobrir a distância do objeto.
+- **TRIG:** pino digital 12 do Arduino, responsável pelo envio do pulso ultrassônico.
+- **ECHO:** pino digital 11 do Arduino, responsável pelo recebimento do sinal de retorno.
 
-**Quais são seus pinos?**
+A programação utiliza o tempo de retorno da onda ultrassônica para calcular a distância entre o robô e um possível obstáculo.
 
-O HC-SR04 possui quatro pinos:
+Foi estabelecido um limite de detecção de 30 cm. Quando um obstáculo é identificado dentro dessa distância, o robô interrompe seu movimento, aciona o LED indicador e executa uma manobra de desvio para a direita.
 
-1. VCC: recebe a alimentação de 5V.
-2. GND: é o pino de aterramento.
-3. TRIG: envia o sinal para iniciar a medição.
-4. ECHO: envia o sinal de retorno para que o Arduino calcule a distância.
+Quando não há obstáculos dentro do limite estabelecido, o robô continua seu deslocamento para frente.
 
-**Principais características**
+## Resultado da montagem
 
-* Alimentação de 5V.
-* Frequência de ultrassom de 40 kHz.
-* Alcance aproximado de 2 cm até 4 metros.
-* Mede distâncias sem contato físico.
-* Pode ser utilizado com Arduino e outros microcontroladores compatíveis.
+O sensor ultrassônico foi instalado e integrado ao sistema eletrônico do Robô NAV, permitindo a identificação de obstáculos por meio da leitura de distância.
+
+Sua utilização em conjunto com o Arduino Uno possibilita que o robô execute comandos de movimentação e desvio conforme a lógica implementada na programação.
