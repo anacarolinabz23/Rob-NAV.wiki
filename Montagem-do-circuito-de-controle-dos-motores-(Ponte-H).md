@@ -54,7 +54,7 @@ Durante essa etapa, foi possível verificar o acionamento dos motores por meio d
 A montagem do circuito de controle dos motores utilizando o L293D foi concluída e testada com sucesso.
 
 A integração entre o Arduino Uno, o circuito de controle e os motores DC possibilitou implementar o sistema de movimentação do Robô NAV, permitindo o controle dos motores por meio da programação desenvolvida.
-<img width="1366" height="510" alt="Robô NAV" src="https://github.com/user-attachments/assets/7aaca596-194f-47f1-959d-482569cd270f" />
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/d763e26a-4b29-4a6b-b83c-66af14b20399" />
+<img width="1300" height="530" alt="Robô NAV" src="https://github.com/user-attachments/assets/7aaca596-194f-47f1-959d-482569cd270f" />
+<img width="1300" height="530" alt="image" src="https://github.com/user-attachments/assets/d763e26a-4b29-4a6b-b83c-66af14b20399" />
 
 [Robô NAV.pdf](https://github.com/user-attachments/files/35357376/Robo.NAV.pdf)
