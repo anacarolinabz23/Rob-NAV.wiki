@@ -1,5 +1,3 @@
-# Montagem do circuito de controle dos motores (Ponte H)
-
 ## Introdução
 
 A ponte H é um circuito utilizado para controlar o sentido de rotação de motores de corrente contínua (DC), permitindo que eles realizem movimentos para frente, para trás e mudanças de direção.
