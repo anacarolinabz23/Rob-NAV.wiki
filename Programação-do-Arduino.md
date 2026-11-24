@@ -65,7 +65,7 @@ O código completo utilizado na programação do Robô NAV está disponível no 
 
 **codigo/robo_nav.ino**
 
-[(https://github.com/anacarolinabz23/Rob-NAV/blob/b2b493d107d5e2503a72b3f7fb4ea9cf2ad3c0d3/codigo/robo_nav.ino)]
+[[Código](https://github.com/anacarolinabz23/Rob-NAV/blob/b2b493d107d5e2503a72b3f7fb4ea9cf2ad3c0d3/codigo/robo_nav.ino)]
 
 ## Resultado da programação
 
