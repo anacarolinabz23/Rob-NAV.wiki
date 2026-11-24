@@ -57,9 +57,9 @@ Demonstração do robô em movimento sobre uma superfície plana, permitindo obs
 
 Registro da programação utilizada no Arduino e da montagem eletrônica do robô, incluindo a demonstração do sensor ultrassônico com um objeto posicionado à sua frente.
 
-https://github.com/user-attachments/assets/cd797e9c-c083-4a50-b3d6-4fa9a2b3b8aa
-
 https://github.com/user-attachments/assets/97700af7-3069-4a21-b168-9824bdd59d06
+
+https://github.com/user-attachments/assets/cd797e9c-c083-4a50-b3d6-4fa9a2b3b8aa
 
 ## 8. Conclusão
 
