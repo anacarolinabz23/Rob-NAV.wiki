@@ -1,0 +1,1 @@
+Esquema ilustrativo das conexões eletrônicas desenvolvido no Tinkercad. A alimentação representada pode diferir da configuração utilizada na montagem física.
